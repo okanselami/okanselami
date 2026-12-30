@@ -13,19 +13,6 @@ workflows that keep people in control of important decisions.
 - Accessible interfaces and reusable components.
 - Agent-assisted development with automated tests and independent review.
 
-### Selected projects
-
-[React Claymorphism](https://github.com/okanselami/react-claymorphism)
-— A React component library exploring claymorphism.
-
-[Autocomplete Component](https://github.com/okanselami/autocomplete-component)
-— An autocomplete interface built with TypeScript.
-
-### Open source
-
-Contributed Turkish language support to
-[Grid.js](https://github.com/grid-js/gridjs).
-
 ### Tools I work with
 
 TypeScript · React · Next.js · Python · FastAPI · PostgreSQL
