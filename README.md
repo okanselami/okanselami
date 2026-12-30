@@ -9,8 +9,6 @@ workflows that keep people in control of important decisions.
 ### 🔭 What I'm working on
 
 - Building AI workflows with evaluation, observability, and human approval.
-- Exploring local inference on Apple Silicon and in the browser.
-- Testing prompt compression, semantic routing, and sensitive-data masking.
 - Coordinating coding agents with shared context, tests, and independent review.
 - Bringing design judgment and accessibility into agent-assisted UI development.
 
